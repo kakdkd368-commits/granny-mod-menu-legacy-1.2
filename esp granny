@@ -1,0 +1,5 @@
+csharp
+if (ModMenu.Chams)
+{
+    grannyMaterial.shader = Shader.Find("Unlit/Color");
+    grannyMaterial.color = Color.red;
