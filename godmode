@@ -1,0 +1,7 @@
+csharp
+if (ModMenu.Immortality)
+{
+    // Disable damage
+    health = maxHealth;
+    return;
+}
